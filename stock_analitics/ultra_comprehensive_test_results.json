@@ -1,0 +1,1666 @@
+[
+  {
+    "scenario": "Short_100d_5trades",
+    "agent_pnl": -4.810708262310371,
+    "random_pnl": 7.74832264450032,
+    "agent_trades": 5,
+    "random_trades": 5,
+    "n_positions_requested": 5,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 100,
+    "start_date": "2024-01-01",
+    "end_date": "2024-04-09"
+  },
+  {
+    "scenario": "Short_100d_10trades",
+    "agent_pnl": 1.2065231994872505,
+    "random_pnl": -1.850051599688328,
+    "agent_trades": 10,
+    "random_trades": 10,
+    "n_positions_requested": 10,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 100,
+    "start_date": "2024-01-01",
+    "end_date": "2024-04-09"
+  },
+  {
+    "scenario": "Short_100d_15trades",
+    "agent_pnl": -14.451265609545501,
+    "random_pnl": 17.279435032783,
+    "agent_trades": 15,
+    "random_trades": 15,
+    "n_positions_requested": 15,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 100,
+    "start_date": "2024-01-01",
+    "end_date": "2024-04-09"
+  },
+  {
+    "scenario": "Short_100d_20trades",
+    "agent_pnl": -27.536475871874742,
+    "random_pnl": -9.374862437753265,
+    "agent_trades": 20,
+    "random_trades": 20,
+    "n_positions_requested": 20,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 100,
+    "start_date": "2024-01-01",
+    "end_date": "2024-04-09"
+  },
+  {
+    "scenario": "Short_100d_30trades",
+    "agent_pnl": -13.043399068727894,
+    "random_pnl": 19.62453914299479,
+    "agent_trades": 30,
+    "random_trades": 30,
+    "n_positions_requested": 30,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 100,
+    "start_date": "2024-01-01",
+    "end_date": "2024-04-09"
+  },
+  {
+    "scenario": "Short_100d_50trades",
+    "agent_pnl": 1.0715043057407598,
+    "random_pnl": 11.082861625481868,
+    "agent_trades": 50,
+    "random_trades": 50,
+    "n_positions_requested": 50,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 100,
+    "start_date": "2024-01-01",
+    "end_date": "2024-04-09"
+  },
+  {
+    "scenario": "Short_100d_75trades",
+    "agent_pnl": 13.977647054551525,
+    "random_pnl": -9.441572286750272,
+    "agent_trades": 75,
+    "random_trades": 75,
+    "n_positions_requested": 75,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 100,
+    "start_date": "2024-01-01",
+    "end_date": "2024-04-09"
+  },
+  {
+    "scenario": "Short_100d_100trades",
+    "agent_pnl": 46.16727249097609,
+    "random_pnl": 44.46500855724834,
+    "agent_trades": 100,
+    "random_trades": 100,
+    "n_positions_requested": 100,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 100,
+    "start_date": "2024-01-01",
+    "end_date": "2024-04-09"
+  },
+  {
+    "scenario": "Medium_200d_5trades",
+    "agent_pnl": -2.2849744679511588,
+    "random_pnl": -17.403744537166787,
+    "agent_trades": 5,
+    "random_trades": 5,
+    "n_positions_requested": 5,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 201,
+    "start_date": "2024-01-01",
+    "end_date": "2024-07-19"
+  },
+  {
+    "scenario": "Medium_200d_10trades",
+    "agent_pnl": 8.789208304931492,
+    "random_pnl": -11.31677904027103,
+    "agent_trades": 10,
+    "random_trades": 10,
+    "n_positions_requested": 10,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 201,
+    "start_date": "2024-01-01",
+    "end_date": "2024-07-19"
+  },
+  {
+    "scenario": "Medium_200d_15trades",
+    "agent_pnl": 7.954564627607681,
+    "random_pnl": -9.230352851324696,
+    "agent_trades": 15,
+    "random_trades": 15,
+    "n_positions_requested": 15,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 201,
+    "start_date": "2024-01-01",
+    "end_date": "2024-07-19"
+  },
+  {
+    "scenario": "Medium_200d_20trades",
+    "agent_pnl": 13.858602463113215,
+    "random_pnl": 6.684219761779843,
+    "agent_trades": 20,
+    "random_trades": 20,
+    "n_positions_requested": 20,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 201,
+    "start_date": "2024-01-01",
+    "end_date": "2024-07-19"
+  },
+  {
+    "scenario": "Medium_200d_30trades",
+    "agent_pnl": 8.46804345772243,
+    "random_pnl": 11.570435447338411,
+    "agent_trades": 30,
+    "random_trades": 30,
+    "n_positions_requested": 30,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 201,
+    "start_date": "2024-01-01",
+    "end_date": "2024-07-19"
+  },
+  {
+    "scenario": "Medium_200d_50trades",
+    "agent_pnl": 26.68353418039733,
+    "random_pnl": 22.4933547464625,
+    "agent_trades": 50,
+    "random_trades": 50,
+    "n_positions_requested": 50,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 201,
+    "start_date": "2024-01-01",
+    "end_date": "2024-07-19"
+  },
+  {
+    "scenario": "Medium_200d_75trades",
+    "agent_pnl": 38.23484875028382,
+    "random_pnl": 58.22877304140941,
+    "agent_trades": 75,
+    "random_trades": 75,
+    "n_positions_requested": 75,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 201,
+    "start_date": "2024-01-01",
+    "end_date": "2024-07-19"
+  },
+  {
+    "scenario": "Medium_200d_100trades",
+    "agent_pnl": -38.2494543903247,
+    "random_pnl": 59.79646447506734,
+    "agent_trades": 100,
+    "random_trades": 100,
+    "n_positions_requested": 100,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 201,
+    "start_date": "2024-01-01",
+    "end_date": "2024-07-19"
+  },
+  {
+    "scenario": "Long_500d_5trades",
+    "agent_pnl": 9.393948231938026,
+    "random_pnl": -6.199724611384099,
+    "agent_trades": 5,
+    "random_trades": 5,
+    "n_positions_requested": 5,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 501,
+    "start_date": "2024-01-01",
+    "end_date": "2025-05-15"
+  },
+  {
+    "scenario": "Long_500d_10trades",
+    "agent_pnl": 1.8218967114086126,
+    "random_pnl": -27.27715607722409,
+    "agent_trades": 10,
+    "random_trades": 10,
+    "n_positions_requested": 10,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 501,
+    "start_date": "2024-01-01",
+    "end_date": "2025-05-15"
+  },
+  {
+    "scenario": "Long_500d_15trades",
+    "agent_pnl": 10.033496341154859,
+    "random_pnl": -41.70204846624328,
+    "agent_trades": 15,
+    "random_trades": 15,
+    "n_positions_requested": 15,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 501,
+    "start_date": "2024-01-01",
+    "end_date": "2025-05-15"
+  },
+  {
+    "scenario": "Long_500d_20trades",
+    "agent_pnl": -8.806416092482252,
+    "random_pnl": -46.16937820983733,
+    "agent_trades": 20,
+    "random_trades": 20,
+    "n_positions_requested": 20,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 501,
+    "start_date": "2024-01-01",
+    "end_date": "2025-05-15"
+  },
+  {
+    "scenario": "Long_500d_30trades",
+    "agent_pnl": 14.883941666072317,
+    "random_pnl": -31.744820269829702,
+    "agent_trades": 30,
+    "random_trades": 30,
+    "n_positions_requested": 30,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 501,
+    "start_date": "2024-01-01",
+    "end_date": "2025-05-15"
+  },
+  {
+    "scenario": "Long_500d_50trades",
+    "agent_pnl": 5.58308312328154,
+    "random_pnl": -53.052580235545335,
+    "agent_trades": 50,
+    "random_trades": 50,
+    "n_positions_requested": 50,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 501,
+    "start_date": "2024-01-01",
+    "end_date": "2025-05-15"
+  },
+  {
+    "scenario": "Long_500d_75trades",
+    "agent_pnl": -45.305443394732606,
+    "random_pnl": -86.4003059968517,
+    "agent_trades": 75,
+    "random_trades": 75,
+    "n_positions_requested": 75,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 501,
+    "start_date": "2024-01-01",
+    "end_date": "2025-05-15"
+  },
+  {
+    "scenario": "Long_500d_100trades",
+    "agent_pnl": -25.030249634940603,
+    "random_pnl": -93.60317462337129,
+    "agent_trades": 100,
+    "random_trades": 100,
+    "n_positions_requested": 100,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 501,
+    "start_date": "2024-01-01",
+    "end_date": "2025-05-15"
+  },
+  {
+    "scenario": "Early_2024_5trades",
+    "agent_pnl": -7.1222389031586175,
+    "random_pnl": -12.007160028203344,
+    "agent_trades": 5,
+    "random_trades": 5,
+    "n_positions_requested": 5,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 182,
+    "start_date": "2024-01-01",
+    "end_date": "2024-06-30"
+  },
+  {
+    "scenario": "Early_2024_10trades",
+    "agent_pnl": 9.03168967648321,
+    "random_pnl": -14.621369899029588,
+    "agent_trades": 10,
+    "random_trades": 10,
+    "n_positions_requested": 10,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 182,
+    "start_date": "2024-01-01",
+    "end_date": "2024-06-30"
+  },
+  {
+    "scenario": "Early_2024_15trades",
+    "agent_pnl": 7.351003086974615,
+    "random_pnl": -30.17777314018332,
+    "agent_trades": 15,
+    "random_trades": 15,
+    "n_positions_requested": 15,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 182,
+    "start_date": "2024-01-01",
+    "end_date": "2024-06-30"
+  },
+  {
+    "scenario": "Early_2024_20trades",
+    "agent_pnl": 16.196006009834576,
+    "random_pnl": -46.222441038357445,
+    "agent_trades": 20,
+    "random_trades": 20,
+    "n_positions_requested": 20,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 182,
+    "start_date": "2024-01-01",
+    "end_date": "2024-06-30"
+  },
+  {
+    "scenario": "Early_2024_30trades",
+    "agent_pnl": -20.08562163055234,
+    "random_pnl": -62.27121824214487,
+    "agent_trades": 30,
+    "random_trades": 30,
+    "n_positions_requested": 30,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 182,
+    "start_date": "2024-01-01",
+    "end_date": "2024-06-30"
+  },
+  {
+    "scenario": "Early_2024_50trades",
+    "agent_pnl": 24.92023839370215,
+    "random_pnl": -35.494527836975465,
+    "agent_trades": 50,
+    "random_trades": 50,
+    "n_positions_requested": 50,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 182,
+    "start_date": "2024-01-01",
+    "end_date": "2024-06-30"
+  },
+  {
+    "scenario": "Early_2024_75trades",
+    "agent_pnl": -15.871926604225862,
+    "random_pnl": -66.82407605048292,
+    "agent_trades": 75,
+    "random_trades": 75,
+    "n_positions_requested": 75,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 182,
+    "start_date": "2024-01-01",
+    "end_date": "2024-06-30"
+  },
+  {
+    "scenario": "Early_2024_100trades",
+    "agent_pnl": -60.29073167178389,
+    "random_pnl": -70.54688367918145,
+    "agent_trades": 100,
+    "random_trades": 100,
+    "n_positions_requested": 100,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 182,
+    "start_date": "2024-01-01",
+    "end_date": "2024-06-30"
+  },
+  {
+    "scenario": "Mid_2024_5trades",
+    "agent_pnl": 1.4080040783331071,
+    "random_pnl": 32.71585050897241,
+    "agent_trades": 5,
+    "random_trades": 5,
+    "n_positions_requested": 5,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 180,
+    "start_date": "2024-04-01",
+    "end_date": "2024-09-27"
+  },
+  {
+    "scenario": "Mid_2024_10trades",
+    "agent_pnl": -16.56071775297319,
+    "random_pnl": 26.012998565774893,
+    "agent_trades": 10,
+    "random_trades": 10,
+    "n_positions_requested": 10,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 180,
+    "start_date": "2024-04-01",
+    "end_date": "2024-09-27"
+  },
+  {
+    "scenario": "Mid_2024_15trades",
+    "agent_pnl": -9.546711320330303,
+    "random_pnl": 34.782494193226924,
+    "agent_trades": 15,
+    "random_trades": 15,
+    "n_positions_requested": 15,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 180,
+    "start_date": "2024-04-01",
+    "end_date": "2024-09-27"
+  },
+  {
+    "scenario": "Mid_2024_20trades",
+    "agent_pnl": -0.023928481082265307,
+    "random_pnl": 38.888286817164754,
+    "agent_trades": 20,
+    "random_trades": 20,
+    "n_positions_requested": 20,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 180,
+    "start_date": "2024-04-01",
+    "end_date": "2024-09-27"
+  },
+  {
+    "scenario": "Mid_2024_30trades",
+    "agent_pnl": -20.393596159008993,
+    "random_pnl": 35.91038312773554,
+    "agent_trades": 30,
+    "random_trades": 30,
+    "n_positions_requested": 30,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 180,
+    "start_date": "2024-04-01",
+    "end_date": "2024-09-27"
+  },
+  {
+    "scenario": "Mid_2024_50trades",
+    "agent_pnl": -15.54337629772229,
+    "random_pnl": 46.28589824703214,
+    "agent_trades": 50,
+    "random_trades": 50,
+    "n_positions_requested": 50,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 180,
+    "start_date": "2024-04-01",
+    "end_date": "2024-09-27"
+  },
+  {
+    "scenario": "Mid_2024_75trades",
+    "agent_pnl": -48.21597116594616,
+    "random_pnl": -7.355695350717085,
+    "agent_trades": 75,
+    "random_trades": 75,
+    "n_positions_requested": 75,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 180,
+    "start_date": "2024-04-01",
+    "end_date": "2024-09-27"
+  },
+  {
+    "scenario": "Mid_2024_100trades",
+    "agent_pnl": -44.646485764274246,
+    "random_pnl": -3.565627096463487,
+    "agent_trades": 100,
+    "random_trades": 100,
+    "n_positions_requested": 100,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 180,
+    "start_date": "2024-04-01",
+    "end_date": "2024-09-27"
+  },
+  {
+    "scenario": "Late_2024_5trades",
+    "agent_pnl": 7.131954110226999,
+    "random_pnl": 9.169972616456121,
+    "agent_trades": 5,
+    "random_trades": 5,
+    "n_positions_requested": 5,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 180,
+    "start_date": "2024-07-01",
+    "end_date": "2024-12-27"
+  },
+  {
+    "scenario": "Late_2024_10trades",
+    "agent_pnl": 13.906913450843334,
+    "random_pnl": 30.434211583536268,
+    "agent_trades": 10,
+    "random_trades": 10,
+    "n_positions_requested": 10,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 180,
+    "start_date": "2024-07-01",
+    "end_date": "2024-12-27"
+  },
+  {
+    "scenario": "Late_2024_15trades",
+    "agent_pnl": -2.048885609961445,
+    "random_pnl": 50.82910446521551,
+    "agent_trades": 15,
+    "random_trades": 15,
+    "n_positions_requested": 15,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 180,
+    "start_date": "2024-07-01",
+    "end_date": "2024-12-27"
+  },
+  {
+    "scenario": "Late_2024_20trades",
+    "agent_pnl": -7.22162531151379,
+    "random_pnl": 44.60296546404207,
+    "agent_trades": 20,
+    "random_trades": 20,
+    "n_positions_requested": 20,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 180,
+    "start_date": "2024-07-01",
+    "end_date": "2024-12-27"
+  },
+  {
+    "scenario": "Late_2024_30trades",
+    "agent_pnl": -20.868294072887323,
+    "random_pnl": 35.77818384792906,
+    "agent_trades": 30,
+    "random_trades": 30,
+    "n_positions_requested": 30,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 180,
+    "start_date": "2024-07-01",
+    "end_date": "2024-12-27"
+  },
+  {
+    "scenario": "Late_2024_50trades",
+    "agent_pnl": -31.831698253833522,
+    "random_pnl": 5.0171101257116675,
+    "agent_trades": 50,
+    "random_trades": 50,
+    "n_positions_requested": 50,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 180,
+    "start_date": "2024-07-01",
+    "end_date": "2024-12-27"
+  },
+  {
+    "scenario": "Late_2024_75trades",
+    "agent_pnl": -77.09802536163255,
+    "random_pnl": 5.685875071746096,
+    "agent_trades": 75,
+    "random_trades": 75,
+    "n_positions_requested": 75,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 180,
+    "start_date": "2024-07-01",
+    "end_date": "2024-12-27"
+  },
+  {
+    "scenario": "Late_2024_100trades",
+    "agent_pnl": -79.35844000454345,
+    "random_pnl": 9.979999039917203,
+    "agent_trades": 100,
+    "random_trades": 100,
+    "n_positions_requested": 100,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 180,
+    "start_date": "2024-07-01",
+    "end_date": "2024-12-27"
+  },
+  {
+    "scenario": "Low_Vol_5trades",
+    "agent_pnl": 2.7902049880135564,
+    "random_pnl": -8.631709685329184,
+    "agent_trades": 5,
+    "random_trades": 5,
+    "n_positions_requested": 5,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Low_Vol_10trades",
+    "agent_pnl": -2.561411230128826,
+    "random_pnl": -11.54391902864242,
+    "agent_trades": 10,
+    "random_trades": 10,
+    "n_positions_requested": 10,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Low_Vol_15trades",
+    "agent_pnl": -4.458322158643398,
+    "random_pnl": 3.176504142182438,
+    "agent_trades": 15,
+    "random_trades": 15,
+    "n_positions_requested": 15,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Low_Vol_20trades",
+    "agent_pnl": 5.126912645226099,
+    "random_pnl": 0.044284711606053406,
+    "agent_trades": 20,
+    "random_trades": 20,
+    "n_positions_requested": 20,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Low_Vol_30trades",
+    "agent_pnl": 6.717154446604582,
+    "random_pnl": 1.5277344423160457,
+    "agent_trades": 30,
+    "random_trades": 30,
+    "n_positions_requested": 30,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Low_Vol_50trades",
+    "agent_pnl": 2.8535321490617775,
+    "random_pnl": -28.41141956542151,
+    "agent_trades": 50,
+    "random_trades": 50,
+    "n_positions_requested": 50,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Low_Vol_75trades",
+    "agent_pnl": 0.957491580463838,
+    "random_pnl": -23.016352956626946,
+    "agent_trades": 75,
+    "random_trades": 75,
+    "n_positions_requested": 75,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Low_Vol_100trades",
+    "agent_pnl": -4.332932649507697,
+    "random_pnl": -7.987514026726615,
+    "agent_trades": 100,
+    "random_trades": 100,
+    "n_positions_requested": 100,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "High_Vol_5trades",
+    "agent_pnl": -17.673811434653643,
+    "random_pnl": -21.125512142659375,
+    "agent_trades": 5,
+    "random_trades": 5,
+    "n_positions_requested": 5,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "High_Vol_10trades",
+    "agent_pnl": -10.720299581484738,
+    "random_pnl": -33.61377053950113,
+    "agent_trades": 10,
+    "random_trades": 10,
+    "n_positions_requested": 10,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "High_Vol_15trades",
+    "agent_pnl": -19.510361298508947,
+    "random_pnl": -55.187478886994995,
+    "agent_trades": 15,
+    "random_trades": 15,
+    "n_positions_requested": 15,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "High_Vol_20trades",
+    "agent_pnl": -30.436866594774003,
+    "random_pnl": -115.89144423498121,
+    "agent_trades": 20,
+    "random_trades": 20,
+    "n_positions_requested": 20,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "High_Vol_30trades",
+    "agent_pnl": -30.08710054734601,
+    "random_pnl": -128.04448315398196,
+    "agent_trades": 30,
+    "random_trades": 30,
+    "n_positions_requested": 30,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "High_Vol_50trades",
+    "agent_pnl": -26.071329347214245,
+    "random_pnl": -72.60219674363807,
+    "agent_trades": 50,
+    "random_trades": 50,
+    "n_positions_requested": 50,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "High_Vol_75trades",
+    "agent_pnl": -19.164716065607145,
+    "random_pnl": -37.99764695195084,
+    "agent_trades": 75,
+    "random_trades": 75,
+    "n_positions_requested": 75,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "High_Vol_100trades",
+    "agent_pnl": -4.812138704941717,
+    "random_pnl": 91.02264778570196,
+    "agent_trades": 100,
+    "random_trades": 100,
+    "n_positions_requested": 100,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Bull_Trend_5trades",
+    "agent_pnl": -0.3706933149523053,
+    "random_pnl": 12.995327652960086,
+    "agent_trades": 5,
+    "random_trades": 5,
+    "n_positions_requested": 5,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Bull_Trend_10trades",
+    "agent_pnl": -3.280801445525796,
+    "random_pnl": 47.51391797177864,
+    "agent_trades": 10,
+    "random_trades": 10,
+    "n_positions_requested": 10,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Bull_Trend_15trades",
+    "agent_pnl": 1.0952394493285027,
+    "random_pnl": 44.29682050760435,
+    "agent_trades": 15,
+    "random_trades": 15,
+    "n_positions_requested": 15,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Bull_Trend_20trades",
+    "agent_pnl": 1.5843701734700488,
+    "random_pnl": 71.18761340646971,
+    "agent_trades": 20,
+    "random_trades": 20,
+    "n_positions_requested": 20,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Bull_Trend_30trades",
+    "agent_pnl": 13.349510403719691,
+    "random_pnl": 40.16847324336115,
+    "agent_trades": 30,
+    "random_trades": 30,
+    "n_positions_requested": 30,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Bull_Trend_50trades",
+    "agent_pnl": 26.43188418154405,
+    "random_pnl": 25.399011643578987,
+    "agent_trades": 50,
+    "random_trades": 50,
+    "n_positions_requested": 50,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Bull_Trend_75trades",
+    "agent_pnl": 88.40358675031034,
+    "random_pnl": 85.27532147772344,
+    "agent_trades": 75,
+    "random_trades": 75,
+    "n_positions_requested": 75,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Bull_Trend_100trades",
+    "agent_pnl": 110.93825059644067,
+    "random_pnl": 135.7487315361743,
+    "agent_trades": 100,
+    "random_trades": 100,
+    "n_positions_requested": 100,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Bear_Trend_5trades",
+    "agent_pnl": -3.067616596355567,
+    "random_pnl": 2.8559707475773592,
+    "agent_trades": 5,
+    "random_trades": 5,
+    "n_positions_requested": 5,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Bear_Trend_10trades",
+    "agent_pnl": -16.632638899652676,
+    "random_pnl": 11.671269582927124,
+    "agent_trades": 10,
+    "random_trades": 10,
+    "n_positions_requested": 10,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Bear_Trend_15trades",
+    "agent_pnl": 10.012626402001615,
+    "random_pnl": -24.81612743221507,
+    "agent_trades": 15,
+    "random_trades": 15,
+    "n_positions_requested": 15,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Bear_Trend_20trades",
+    "agent_pnl": 13.564534838064265,
+    "random_pnl": -5.043732023747921,
+    "agent_trades": 20,
+    "random_trades": 20,
+    "n_positions_requested": 20,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Bear_Trend_30trades",
+    "agent_pnl": 14.259553707848596,
+    "random_pnl": -15.922210598383792,
+    "agent_trades": 30,
+    "random_trades": 30,
+    "n_positions_requested": 30,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Bear_Trend_50trades",
+    "agent_pnl": 41.6002292241248,
+    "random_pnl": -48.789352536408565,
+    "agent_trades": 50,
+    "random_trades": 50,
+    "n_positions_requested": 50,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Bear_Trend_75trades",
+    "agent_pnl": 41.511397677973946,
+    "random_pnl": 31.223929089352172,
+    "agent_trades": 75,
+    "random_trades": 75,
+    "n_positions_requested": 75,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Bear_Trend_100trades",
+    "agent_pnl": 18.717106836876944,
+    "random_pnl": 112.02815311287287,
+    "agent_trades": 100,
+    "random_trades": 100,
+    "n_positions_requested": 100,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Heavy_Tails_5trades",
+    "agent_pnl": 0.4487556935174837,
+    "random_pnl": 13.424615243391528,
+    "agent_trades": 5,
+    "random_trades": 5,
+    "n_positions_requested": 5,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Heavy_Tails_10trades",
+    "agent_pnl": 5.142915967726822,
+    "random_pnl": 11.409214694453155,
+    "agent_trades": 10,
+    "random_trades": 10,
+    "n_positions_requested": 10,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Heavy_Tails_15trades",
+    "agent_pnl": 9.082793606550794,
+    "random_pnl": 10.515410314454286,
+    "agent_trades": 15,
+    "random_trades": 15,
+    "n_positions_requested": 15,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Heavy_Tails_20trades",
+    "agent_pnl": 15.787632538342478,
+    "random_pnl": -5.586561815495173,
+    "agent_trades": 20,
+    "random_trades": 20,
+    "n_positions_requested": 20,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Heavy_Tails_30trades",
+    "agent_pnl": 19.256448617428333,
+    "random_pnl": -13.733647609197163,
+    "agent_trades": 30,
+    "random_trades": 30,
+    "n_positions_requested": 30,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Heavy_Tails_50trades",
+    "agent_pnl": -13.900232696389509,
+    "random_pnl": -41.556330595678475,
+    "agent_trades": 50,
+    "random_trades": 50,
+    "n_positions_requested": 50,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Heavy_Tails_75trades",
+    "agent_pnl": -11.240607550332228,
+    "random_pnl": -32.934015957406004,
+    "agent_trades": 75,
+    "random_trades": 75,
+    "n_positions_requested": 75,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Heavy_Tails_100trades",
+    "agent_pnl": -35.33523556792811,
+    "random_pnl": -55.384312094929285,
+    "agent_trades": 100,
+    "random_trades": 100,
+    "n_positions_requested": 100,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Uniform_Noise_5trades",
+    "agent_pnl": 6.5752229420137525,
+    "random_pnl": -26.4446539682003,
+    "agent_trades": 5,
+    "random_trades": 5,
+    "n_positions_requested": 5,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Uniform_Noise_10trades",
+    "agent_pnl": -5.725251631723481,
+    "random_pnl": -47.331845946599884,
+    "agent_trades": 10,
+    "random_trades": 10,
+    "n_positions_requested": 10,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Uniform_Noise_15trades",
+    "agent_pnl": -0.5078380883531537,
+    "random_pnl": 3.2679594498889486,
+    "agent_trades": 15,
+    "random_trades": 15,
+    "n_positions_requested": 15,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Uniform_Noise_20trades",
+    "agent_pnl": 17.380786614530805,
+    "random_pnl": -8.369860079083281,
+    "agent_trades": 20,
+    "random_trades": 20,
+    "n_positions_requested": 20,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Uniform_Noise_30trades",
+    "agent_pnl": 11.105647931567702,
+    "random_pnl": 19.723106014855475,
+    "agent_trades": 30,
+    "random_trades": 30,
+    "n_positions_requested": 30,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Uniform_Noise_50trades",
+    "agent_pnl": 32.32531930892796,
+    "random_pnl": -31.488186107325987,
+    "agent_trades": 50,
+    "random_trades": 50,
+    "n_positions_requested": 50,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Uniform_Noise_75trades",
+    "agent_pnl": 18.55395550803273,
+    "random_pnl": -88.55003197515255,
+    "agent_trades": 75,
+    "random_trades": 75,
+    "n_positions_requested": 75,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Uniform_Noise_100trades",
+    "agent_pnl": 20.72761381413018,
+    "random_pnl": -112.78834285320102,
+    "agent_trades": 100,
+    "random_trades": 100,
+    "n_positions_requested": 100,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Student_T_5trades",
+    "agent_pnl": -14.50926670196489,
+    "random_pnl": 21.861294472222795,
+    "agent_trades": 5,
+    "random_trades": 5,
+    "n_positions_requested": 5,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Student_T_10trades",
+    "agent_pnl": 7.323935635664284,
+    "random_pnl": -5.636023262910982,
+    "agent_trades": 10,
+    "random_trades": 10,
+    "n_positions_requested": 10,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Student_T_15trades",
+    "agent_pnl": 13.721589331619882,
+    "random_pnl": -6.235801389864363,
+    "agent_trades": 15,
+    "random_trades": 15,
+    "n_positions_requested": 15,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Student_T_20trades",
+    "agent_pnl": 33.08412022447254,
+    "random_pnl": 27.169001926223913,
+    "agent_trades": 20,
+    "random_trades": 20,
+    "n_positions_requested": 20,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Student_T_30trades",
+    "agent_pnl": 43.2107709448746,
+    "random_pnl": 17.56566487051569,
+    "agent_trades": 30,
+    "random_trades": 30,
+    "n_positions_requested": 30,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Student_T_50trades",
+    "agent_pnl": -36.22802853555787,
+    "random_pnl": 48.75066722811185,
+    "agent_trades": 50,
+    "random_trades": 50,
+    "n_positions_requested": 50,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Student_T_75trades",
+    "agent_pnl": -37.69554048603568,
+    "random_pnl": 31.71870779683401,
+    "agent_trades": 75,
+    "random_trades": 75,
+    "n_positions_requested": 75,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  {
+    "scenario": "Student_T_100trades",
+    "agent_pnl": -85.35208267149301,
+    "random_pnl": 126.56494889775988,
+    "agent_trades": 100,
+    "random_trades": 100,
+    "n_positions_requested": 100,
+    "params": {
+      "stop_buffer_pct": 0.005,
+      "min_hold": 1,
+      "max_hold": 10
+    },
+    "series_length": 366,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  }
+]
